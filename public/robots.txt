@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://arshan-water-civil.onrender.com/sitemap.xml
